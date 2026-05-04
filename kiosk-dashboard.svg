@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI campus kiosk dashboard mockup</title>
+  <desc id="desc">A campus lobby with an interactive kiosk interface, character tiles, and project dashboard elements.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#dcecf0"/>
+      <stop offset="1" stop-color="#f7f0df"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#16465a"/>
+      <stop offset="1" stop-color="#28738c"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#wall)"/>
+  <rect x="0" y="460" width="960" height="260" fill="#d7c9af"/>
+  <path d="M0 466h960" stroke="#b7aa91" stroke-width="5"/>
+  <rect x="98" y="94" width="260" height="146" rx="12" fill="#fff" opacity=".78"/>
+  <rect x="622" y="80" width="210" height="118" rx="12" fill="#fff" opacity=".72"/>
+  <rect x="150" y="142" width="158" height="14" rx="7" fill="#81a9b8"/>
+  <rect x="150" y="174" width="118" height="10" rx="5" fill="#b4cbd3"/>
+  <rect x="662" y="126" width="126" height="13" rx="6" fill="#d0a351"/>
+  <rect x="662" y="154" width="86" height="9" rx="4" fill="#bdc8cf"/>
+  <ellipse cx="487" cy="632" rx="186" ry="32" fill="#a98f6a" opacity=".28"/>
+  <rect x="384" y="160" width="210" height="382" rx="28" fill="#24313a"/>
+  <rect x="406" y="184" width="166" height="274" rx="18" fill="url(#screen)"/>
+  <rect x="442" y="542" width="94" height="40" rx="11" fill="#24313a"/>
+  <rect x="412" y="582" width="158" height="34" rx="12" fill="#1e2930"/>
+  <circle cx="489" cy="230" r="34" fill="#f5d2aa"/>
+  <path d="M451 286c14-22 31-33 51-33s37 11 51 33v36H451z" fill="#e6f2f6"/>
+  <circle cx="476" cy="225" r="4" fill="#17324d"/>
+  <circle cx="502" cy="225" r="4" fill="#17324d"/>
+  <path d="M476 247c10 7 20 7 30 0" stroke="#17324d" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="430" y="352" width="118" height="12" rx="6" fill="#cde4ec"/>
+  <rect x="430" y="376" width="84" height="10" rx="5" fill="#92bdca"/>
+  <rect x="430" y="404" width="118" height="30" rx="9" fill="#f6fbfd"/>
+  <circle cx="190" cy="375" r="48" fill="#f1c7a1"/>
+  <path d="M126 482c12-46 33-70 64-70s52 24 64 70z" fill="#4b8063"/>
+  <circle cx="758" cy="392" r="44" fill="#cfa079"/>
+  <path d="M700 490c11-44 30-66 58-66s48 22 60 66z" fill="#b07a2b"/>
+  <rect x="92" y="536" width="228" height="56" rx="12" fill="#ffffff" opacity=".8"/>
+  <rect x="641" y="532" width="216" height="54" rx="12" fill="#ffffff" opacity=".8"/>
+  <rect x="118" y="558" width="142" height="10" rx="5" fill="#80a9b7"/>
+  <rect x="666" y="553" width="122" height="10" rx="5" fill="#80a9b7"/>
+  <rect x="666" y="572" width="78" height="8" rx="4" fill="#b7c9d6"/>
+</svg>
